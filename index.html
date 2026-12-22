@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b1d">
+  <meta name="description" content="Molka Hdhili — Cloud & Networks Engineering Student. Discover my projects, skills and journey in cloud, DevOps and software engineering.">
+  <title>Molka Hdhili — Cloud & Networks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/projects.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Molka Hdhili home"><span class="brand-mark">M</span><span>molka<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="navigation">
+      <a href="#about" data-i18n="nav.about">About</a><a href="#journey" data-i18n="nav.journey">Journey</a><a href="#skills" data-i18n="nav.skills">Skills</a><a href="#projects" data-i18n="nav.projects">Projects</a><a href="#contact" data-i18n="nav.contact">Contact</a>
+      <button class="language-switch" id="languageSwitch" aria-label="Switch language"><span class="lang-active">EN</span><span class="lang-divider">/</span><span>FR</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="hero.status">OPEN TO LEARNING & OPPORTUNITIES</span></div>
+        <p class="hero-kicker" data-i18n="hero.hello">Hello, I'm</p>
+        <h1>Molka<br><span class="gradient-text">Hdhili.</span></h1>
+        <h2 data-i18n="hero.role">Cloud & Networks Engineering Student</h2>
+        <p class="hero-description" data-i18n="hero.description">I build, automate and explore digital solutions — with a growing focus on cloud infrastructure, DevOps and secure systems.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects" data-i18n="hero.cta">Explore my work <span>↗</span></a><a class="button button-ghost" href="#contact" data-i18n="hero.contact">Let's connect</a></div>
+        <div class="hero-social"><a href="https://github.com/molka-hdhili" target="_blank" rel="noreferrer">GitHub ↗</a><span>·</span><span data-i18n="hero.location">Based in Tunisia</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract purple and orange orbit illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="orb-core"><span>MH</span><small>BUILD · LEARN · GROW</small></div>
+        <span class="orbit-tag tag-cloud">☁ CLOUD</span><span class="orbit-tag tag-code">&lt;/&gt; CODE</span><span class="orbit-tag tag-network">◎ NETWORKS</span>
+        <span class="spark spark-one">✳</span><span class="spark spark-two">✦</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span><span data-i18n="hero.scroll">SCROLL TO DISCOVER</span></a>
+    </section>
+
+    <section class="section-shell section-block" id="about">
+      <div class="section-heading"><p class="section-index">01 / <span data-i18n="sections.about">ABOUT</span></p><h2 data-i18n="about.title">Curious mind.<br><span class="gradient-text">Builder's mindset.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-lead"><p data-i18n="about.lead">I'm an engineering student passionate about the systems that power our digital world.</p></div>
+        <div class="about-body"><p data-i18n="about.body">From networks and software development to cloud infrastructure and automation, I enjoy understanding how things work and turning ideas into practical solutions. I value curiosity, teamwork and continuous improvement.</p><p data-i18n="about.focus">My current direction: Cloud Engineering, DevOps and cybersecurity — building reliable systems with a security-first mindset.</p><div class="focus-tags"><span>Cloud</span><span>DevOps</span><span>Cybersecurity</span><span>Automation</span></div></div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="journey">
+      <div class="section-heading"><p class="section-index">02 / <span data-i18n="sections.journey">MY JOURNEY</span></p><h2 data-i18n="journey.title">Learning by doing.</h2><p class="section-subtitle" data-i18n="journey.subtitle">The academic path and communities shaping my journey.</p></div>
+      <div class="journey-grid">
+        <div class="journey-column"><h3 data-i18n="journey.education">Education</h3>
+          <article class="timeline-card"><span class="timeline-dot"></span><p class="card-meta">TEK-UP · TUNISIA</p><h4 data-i18n="journey.tekup">Engineering Cycle — Cloud & Networks</h4><p data-i18n="journey.tekupDesc">Engineering studies focused on cloud computing, networks and infrastructure.</p><span class="timeline-label" data-i18n="journey.current">CURRENT</span></article>
+          <article class="timeline-card"><span class="timeline-dot"></span><p class="card-meta">FSS · TUNISIA</p><h4 data-i18n="journey.fss">Bachelor's Degree in Computer Systems Engineering</h4><p data-i18n="journey.fssDesc">Specialization in Networks and Systems.</p></article>
+        </div>
+        <div class="journey-column"><h3 data-i18n="journey.community">Community & Leadership</h3>
+          <article class="timeline-card"><span class="timeline-dot orange"></span><p class="card-meta">AIESEC MANAR</p><h4 data-i18n="journey.aiesec">iGT — Sales Department</h4><p data-i18n="journey.aiesecDesc">Contributing to business development and sales activities within the exchange program team.</p></article>
+          <article class="timeline-card"><span class="timeline-dot orange"></span><p class="card-meta">TEKNOVA</p><h4 data-i18n="journey.teknova">Media Team Member</h4><p data-i18n="journey.teknovaDesc">Taking part in media and communication initiatives within the student community.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="skills">
+      <div class="section-heading"><p class="section-index">03 / <span data-i18n="sections.skills">TOOLBOX</span></p><h2 data-i18n="skills.title">Tools I work with.</h2><p class="section-subtitle" data-i18n="skills.subtitle">A growing toolkit across development, infrastructure and collaboration.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">☁</div><h3 data-i18n="skills.cloud">Cloud & Infrastructure</h3><div class="skill-list"><span>AWS</span><span>Terraform</span><span>Docker</span><span>Linux</span><span>Networking</span></div></article>
+        <article class="skill-card"><div class="skill-icon">&lt;/&gt;</div><h3 data-i18n="skills.development">Development</h3><div class="skill-list"><span>Python</span><span>Java</span><span>Spring Boot</span><span>React</span><span>JavaScript</span><span>PHP</span></div></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3 data-i18n="skills.data">Data & Tools</h3><div class="skill-list"><span>MySQL</span><span>Oracle</span><span>Git</span><span>GitHub</span><span>CI/CD</span><span>REST APIs</span></div></article>
+        <article class="skill-card skill-card-accent"><div class="skill-icon">✳</div><h3 data-i18n="skills.mindset">Ways of working</h3><div class="skill-list"><span data-i18n="skills.teamwork">Teamwork</span><span data-i18n="skills.problem">Problem solving</span><span data-i18n="skills.learning">Continuous learning</span><span data-i18n="skills.communication">Communication</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="projects">
+      <div class="section-heading projects-heading"><div><p class="section-index">04 / <span data-i18n="sections.projects">SELECTED WORK</span></p><h2 data-i18n="projects.title">Things I've built.</h2><p class="section-subtitle" data-i18n="projects.subtitle">A selection of public repositories and hands-on projects.</p></div><a class="text-link" href="https://github.com/molka-hdhili?tab=repositories" target="_blank" rel="noreferrer" data-i18n="projects.all">All repositories ↗</a></div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section class="section-shell contact-section section-block" id="contact">
+      <div class="contact-panel"><div class="contact-glow"></div><p class="section-index">05 / <span data-i18n="sections.contact">CONTACT</span></p><h2 data-i18n="contact.title">Have an idea?<br><span class="gradient-text">Let's make it happen.</span></h2><p data-i18n="contact.description">I'm always happy to connect, exchange ideas and explore opportunities around cloud, DevOps and technology.</p><div class="contact-actions"><a class="button button-primary" href="https://github.com/molka-hdhili" target="_blank" rel="noreferrer" data-i18n="contact.github">Find me on GitHub ↗</a><a class="button button-ghost" href="https://github.com/molka-hdhili?tab=repositories" target="_blank" rel="noreferrer" data-i18n="contact.repositories">Browse repositories</a></div></div>
+    </section>
+  </main>
+  <footer class="footer section-shell"><a class="brand" href="#home"><span class="brand-mark">M</span><span>molka<span class="brand-dot">.</span></span></a><p data-i18n="footer.note">Designed with curiosity & a little purple magic.</p><span>© <span id="year"></span> Molka Hdhili</span></footer>
+</body>
+</html>
